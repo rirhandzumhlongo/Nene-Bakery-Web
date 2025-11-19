@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Nene’s Bakery</title>
+    <meta name="description" content="Contact us for general inquiries.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1>Contact Us</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="enquiry.html">Enquiry</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Send Us a Message</h2>
+
+    <form id="contactForm">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <label>Message Type:</label>
+        <select id="type" required>
+            <option value="">Select an option</option>
+            <option>General Enquiry</option>
+            <option>Order Issue</option>
+            <option>Delivery Question</option>
+        </select>
+
+        <label>Message:</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+
+    <p id="contactResponse"></p>
+</section>
+
+<footer>
+    <p>© 2025 Nene's Bakery</p>
+</footer>
+
+</body>
+</html>

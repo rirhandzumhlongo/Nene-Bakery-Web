@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nene’s Bakery | Products</title>
+    <meta name="description" content="Browse our cakes, tarts, macarons and baked treats at Nene’s Bakery.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Our Products</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+        <a href="enquiry.html">Enquiry</a>
+    </nav>
+</header>
+
+
+<!-- ============================= -->
+<!--       CAKES CATEGORY          -->
+<!-- ============================= -->
+<section>
+    <h2>Cakes</h2>
+    <div class="product-grid">
+
+        <div class="product">
+            <h3>Chocolate Cake</h3>
+            <img src="cake.jpg" alt="Chocolate Cake" onclick="openLightbox('images/cake.jpg')">
+            <p class="price">R180</p>
+        </div>
+
+        <div class="product">
+            <h3>Vanilla Sponge Cake</h3>
+            <img src="vanilla.jpg" alt="Vanilla Cake" onclick="openLightbox('images/vanilla.jpg')">
+            <p class="price">R150</p>
+        </div>
+
+        <div class="product">
+            <h3>Red Velvet Cake</h3>
+            <img src="images/redvelvet.jpg" alt="Red Velvet Cake" onclick="openLightbox('images/redvelvet.jpg')">
+            <p class="price">R210</p>
+        </div>
+
+        <div class="product">
+            <h3>Carrot Cake</h3>
+            <img src="carrot.jpg" alt="Carrot Cake" onclick="openLightbox('images/carrot.jpg')">
+            <p class="price">R170</p>
+        </div>
+
+        <div class="product">
+            <h3>Cheesecake</h3>
+            <img src="cheesecake.jpg" alt="Cheesecake" onclick="openLightbox('images/cheesecake.jpg')">
+            <p class="price">R190</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ============================= -->
+<!--          TARTS CATEGORY       -->
+<!-- ============================= -->
+<section>
+    <h2>Tarts</h2>
+    <div class="product-grid">
+
+        <div class="product">
+            <h3>Lemon Tart</h3>
+            <img src="tart.jpg" alt="Lemon Tart" onclick="openLightbox('images/tart.jpg')">
+            <p class="price">R45</p>
+        </div>
+
+        <div class="product">
+            <h3>Chocolate Tart</h3>
+            <img src="images/tart2.jpg" alt="Chocolate Tart" onclick="openLightbox('images/tart2.jpg')">
+            <p class="price">R50</p>
+        </div>
+
+        <div class="product">
+            <h3>Fruit Tart</h3>
+            <img src="fruittart.jpg" alt="Fruit Tart" onclick="openLightbox('images/fruittart.jpg')">
+            <p class="price">R55</p>
+        </div>
+
+        <div class="product">
+            <h3>Cream Tart</h3>
+            <img src="creamtart.jpg" alt="Cream Tart" onclick="openLightbox('images/creamtart.jpg')">
+            <p class="price">R40</p>
+        </div>
+
+        <div class="product">
+            <h3>Custard Tart</h3>
+            <img src="custard.jpg" alt="Custard Tart" onclick="openLightbox('images/custard.jpg')">
+            <p class="price">R38</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ============================= -->
+<!--       MACARONS CATEGORY       -->
+<!-- ============================= -->
+<section>
+    <h2>Macarons</h2>
+    <div class="product-grid">
+
+        <div class="product">
+            <h3>Assorted Macarons (Box of 6)</h3>
+            <img src="macarons.jpg" alt="Assorted Macarons" onclick="openLightbox('images/macarons.jpg')">
+            <p class="price">R90</p>
+        </div>
+
+        <div class="product">
+            <h3>Chocolate Macarons</h3>
+            <img src="mac_choc.jpg" alt="Chocolate Macarons" onclick="openLightbox('images/mac_choc.jpg')">
+            <p class="price">R95</p>
+        </div>
+
+        <div class="product">
+            <h3>Vanilla Macarons</h3>
+            <img src="mac_vanilla.jpg" alt="Vanilla Macarons" onclick="openLightbox('images/mac_vanilla.jpg')">
+            <p class="price">R85</p>
+        </div>
+
+        <div class="product">
+            <h3>Strawberry Macarons</h3>
+            <img src="mac_strawberry.jpg" alt="Strawberry Macarons" onclick="openLightbox('images/mac_strawberry.jpg')">
+            <p class="price">R90</p>
+        </div>
+
+        <div class="product">
+            <h3>Mint Macarons</h3>
+            <img src="mac_mint.jpg" alt="Mint Macarons" onclick="openLightbox('images/mac_mint.jpg')">
+            <p class="price">R88</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+</div>
+
+
+<footer>
+    <p>© 2025 Nene's Bakery</p>
+</footer>
+
+</body>
+</html>

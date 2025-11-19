@@ -1,0 +1,303 @@
+/* ===============================
+   GLOBAL STYLING
+==================================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: #fff8f2;
+    color: #3a2e2e;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    color: #3a2e2e;
+}
+
+p {
+    color: #4e3f3f;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+/* ===============================
+   HEADER & NAVBAR
+==================================*/
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #ffffff;
+    border-bottom: 2px solid #f0e6dd;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    height: 70px;
+}
+
+.navbar a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #3a2e2e;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover,
+.navbar .active {
+    color: #c27b48;
+}
+
+/* ===============================
+   HERO SECTION
+==================================*/
+.hero {
+    background: url('images/cake.jpg') center/cover no-repeat;
+    height: 70vh;
+    border-radius: 0 0 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(50, 34, 24, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    max-width: 700px;
+    z-index: 2;
+    animation: fadeInUp 1.3s ease-out;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 18px 0;
+    font-size: 1.2rem;
+}
+
+/* ===============================
+   BUTTONS
+==================================*/
+.btn-primary, .btn-secondary, .large {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: #c27b48;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #a86538;
+}
+
+.btn-secondary {
+    background: #fff;
+    color: #c27b48;
+    border: 2px solid #c27b48;
+}
+
+.btn-secondary:hover {
+    background: #c27b48;
+    color: #fff;
+}
+
+.large {
+    font-size: 1.2rem;
+    padding: 15px 40px;
+}
+
+/* ===============================
+   FEATURED PRODUCTS
+==================================*/
+.featured-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.featured-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.09);
+    padding: 20px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-card h3 {
+    margin: 15px 0 8px;
+}
+
+/* ===============================
+   ABOUT PREVIEW
+==================================*/
+.about-preview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* ===============================
+   CALL TO ACTION (CTA)
+==================================*/
+.cta-section {
+    text-align: center;
+    padding: 80px 8%;
+    background: #f9efe7;
+    border-radius: 10px;
+}
+
+.cta-section h2 {
+    margin-bottom: 10px;
+}
+
+/* ===============================
+   PRODUCT GRID (OTHER PAGES)
+==================================*/
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+    text-align: center;
+}
+
+.product img {
+    border-radius: 12px;
+}
+
+.price {
+    font-weight: 700;
+    margin-top: 8px;
+    color: #c27b48;
+}
+
+/* ===============================
+   LIGHTBOX
+==================================*/
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.lightbox img {
+    width: 70%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+/* ===============================
+   FOOTER
+==================================*/
+footer {
+    background: #3a2e2e;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+==================================*/
+@media (max-width: 900px) {
+    .about-preview {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+/* ===============================
+   ANIMATIONS
+==================================*/
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
